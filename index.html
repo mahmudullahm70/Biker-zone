@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Biker-Zone</title>
+  <!-- google font  -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+    rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+    rel="stylesheet">
+  <!-- tailwind cdn daisyUI cdn -->
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            clifford: '#da373d',
+          },
+          fontFamily: {
+            poppins: ["Poppins", 'serif'],
+            inter: ["inter", 'serif']
+          },
+        },
+      },
+    }
+  </script>
+</head>
+<!-- code starts here -->
+<body class="font-poppins">
+  <!-- header section  -->
+  <header class="md:container mx-auto">
+    <nav>
+      <div class="navbar bg-base-100">
+        <div class="flex-1">
+          <div class="dropdown">
+            <div tabindex="0" role="button" class="btn lg:hidden">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 " fill="none" viewBox="0 0 24 24"
+                stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h8m-8 6h16" />
+              </svg>
+            </div>
+            <ul tabindex="0" class="menu menu-sm dropdown-content bg-base-100 rounded-box z-[1] mt-3 w-52 p-2 shadow">
+              <li><a class="font-bold">Home</a></li>
+              <li><a class="font-bold">Shop</a></li>
+              <li><a class="font-bold">News</a></li>
+              <li><a class="font-bold">Contact</a></li>
+            </ul>
+          </div>
+          <a class="text-xl md:text-3xl font-bold">Biker Zone</a>
+        </div>
+        <div class="navbar-center hidden lg:flex">
+          <ul class="menu menu-horizontal px-1">
+            <li><a class="font-bold">Home</a></li>
+            <li><a class="font-bold">Shop</a></li>
+            <li><a class="font-bold">News</a></li>
+            <li><a class="font-bold">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <a class="btn font-bold bg-[#E76F51]  text-white px-6 hover:text-gray-950">Login</a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- hero section  -->
+    <section class="mb-36">
+      <div class="carousel w-full">
+        <!-- slide 1 -->
+        <div id="slide1"
+          class="carousel-item relative w-full bg-[#d16a5127] flex justify-around items-center md:py-10 lg:h-[550px] ">
+          <div class="flex flex-col lg:flex-row justify-between items-center gap-5 w-2/3 p-6 md:p-0">
+            <div class="space-y-3 lg:space-y-5 w-full">
+              <h1 class="font-extrabold text-4xl md:text-5xl">Ride-on R15 V4 <br> with Smile</h1>
+              <p class="text-md font-light space-y-3 w-full">Amet minim mollit non deserunt ullamco <br>
+                est sit aliqua dolor do amet sint. Velit officia consequat <br> duis enim velit mollit.</p>
+              <button
+                class="btn border-0 font-bold bg-[#E76F51] text-white px-6 hover:text-gray-950">Purchase</button>
+            </div>
+            <img src="./images/bike1.png" class="w-full" />
+
+          </div>
+          <div class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between">
+            <a href="#slide4" class="btn btn-circle">❮</a>
+            <a href="#slide2" class="btn btn-circle">❯</a>
+          </div>
+        </div>
+        <!-- slide2 -->
+        <div id="slide2"
+          class="carousel-item relative w-full bg-[#d16a5127] flex justify-around items-center md:py-10 lg:h-[550px] ">
+          <div class="flex flex-col lg:flex-row justify-between items-center gap-5 w-2/3 p-6 md:p-0">
+            <div class="space-y-3 lg:space-y-5 w-full">
+              <h1 class="font-extrabold text-4xl md:text-5xl">Ride-on R15 V4 <br> with Smile</h1>
+              <p class="text-md font-light space-y-3 w-full">Amet minim mollit non deserunt ullamco <br>
+                est sit aliqua dolor do amet sint. Velit officia consequat <br> duis enim velit mollit.</p>
+              <button
+                class="btn border-0 font-bold bg-[#E76F51] text-white px-6 hover:text-gray-950">Purchase</button>
+            </div>
+            <img src="./images/bike2.png" class="w-full" />
+
+          </div>
+          <div class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between">
+            <a href="#slide1" class="btn btn-circle">❮</a>
+            <a href="#slide3" class="btn btn-circle">❯</a>
+          </div>
+        </div>
+        <!-- slide3 -->
+        <div id="slide3"
+          class="carousel-item relative w-full bg-[#d16a5127] flex justify-around items-center md:py-10 lg:h-[550px] ">
+          <div class="flex flex-col lg:flex-row justify-between items-center gap-5 w-2/3 p-6 md:p-0">
+            <div class="space-y-3 lg:space-y-5 w-full">
+              <h1 class="font-extrabold text-4xl md:text-5xl">Ride-on R15 V4 <br> with Smile</h1>
+              <p class="text-md font-light space-y-3 w-full">Amet minim mollit non deserunt ullamco <br>
+                est sit aliqua dolor do amet sint. Velit officia consequat <br> duis enim velit mollit.</p>
+              <button
+                class="btn border-0 font-bold bg-[#E76F51] text-white px-6 hover:text-gray-950">Purchase</button>
+            </div>
+            <img src="./images/bike3.png" class="w-full" />
+
+          </div>
+          <div class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between">
+            <a href="#slide2" class="btn btn-circle">❮</a>
+            <a href="#slide4" class="btn btn-circle">❯</a>
+          </div>
+        </div>
+        <!-- slide4 -->
+        <div id="slide4"
+          class="carousel-item relative w-full bg-[#d16a5127] flex justify-around items-center md:py-10 lg:h-[550px] ">
+          <div class="flex flex-col lg:flex-row justify-between items-center gap-5 w-2/3 p-6 md:p-0">
+            <div class="space-y-3 lg:space-y-5 w-full">
+              <h1 class="font-extrabold text-4xl md:text-5xl">Ride-on R15 V4 <br> with Smile</h1>
+              <p class="text-md font-light space-y-3 w-full">Amet minim mollit non deserunt ullamco <br>
+                est sit aliqua dolor do amet sint. Velit officia consequat <br> duis enim velit mollit.</p>
+              <button
+                class="btn border-0 font-bold bg-[#E76F51] text-white px-6 hover:text-gray-950">Purchase</button>
+            </div>
+            <img src="./images/bike4.png" class="w-full" />
+
+          </div>
+          <div class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between">
+            <a href="#slide3" class="btn btn-circle">❮</a>
+            <a href="#slide1" class="btn btn-circle">❯</a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </header>
+
+  <main class="md:container mx-auto">
+
+    <!-- bike section  -->
+    <section class="text-center mb-36 max-w-[1170px] mx-auto">
+      <h1 class="text-4xl font-bold mb-16"> Featured Bikes In This Year</h1>
+
+      <div class="grid grid-cols-1 place-items-center gap-10 md:grid-cols-2 lg:grid-cols-3">
+        <img class="grayscale" src="./images/bike-5.png" alt="">
+        <img src="./images/bike-5.png" alt="">
+        <img class="grayscale" src="./images/bike-5.png" alt="">
+      </div>
+    </section>
+
+
+    <!-- latest section  -->
+    <section class="mb-36 max-w-[1170px] mx-auto">
+      <h1 class="text-4xl font-bold mb-16 text-center">Latest News</h1>
+      <!-- card container  -->
+      <div
+        class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 place-items-center gap-10 md:gap-x-0 md:gap-y-4 lg:gap-3 p-5 md:p-0">
+        <!-- card1  -->
+        <div class="card bg-base-100 drop-shadow-md rounded-md border max-w-[370px]">
+          <figure class="px-10 pt-10">
+            <img src="./images/latest1.png" alt="Ducati XDIAVEL S-73" class="rounded-md" />
+          </figure>
+          <div class="card-body space-y-2">
+            <h2 class="card-title font-semibold text-[#18191F] text-2xl">Ducati XDIAVEL S-73</h2>
+            <p class="text-base text-[#6C6C6C]">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lacus,
+              fermentum amet faucibus sed id nisi lectus at.</p>
+            <div class="card-actions">
+              <button class="btn mt-5 font-bold bg-[#E76F51] text-white px-7 hover:text-gray-950">Read More</button>
+            </div>
+          </div>
+        </div>
+        <!-- card1 end  -->
+
+        <!-- card2  -->
+        <div class="card bg-base-100 drop-shadow-md rounded-md border max-w-[370px]">
+          <figure class="px-10 pt-10">
+            <img src="./images/latest2.png" alt="Ducati XDIAVEL S-73" class="rounded-md" />
+          </figure>
+          <div class="card-body space-y-2">
+            <h2 class="card-title font-semibold text-[#18191F] text-2xl">Ducati XDIAVEL S-73</h2>
+            <p class="text-base text-[#6C6C6C]">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lacus,
+              fermentum amet faucibus sed id nisi lectus at.</p>
+            <div class="card-actions">
+              <button
+                class="btn btn-outline mt-5 font-bold border-bike-primary px-7 text-[#E76F51] hover:text-white hover:border-none hover:bg-bike-primary">Read
+                More</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- card3  -->
+        <div class="card bg-base-100 drop-shadow-md rounded-md border max-w-[370px]">
+          <figure class="px-10 pt-10">
+            <img src="./images/latest3.png" alt="Ducati XDIAVEL S-73" class="rounded-md" />
+          </figure>
+          <div class="card-body space-y-2">
+            <h2 class="card-title font-semibold text-[#18191F] text-2xl">Ducati XDIAVEL S-73</h2>
+            <p class="text-base text-[#6C6C6C]">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lacus,
+              fermentum amet faucibus sed id nisi lectus at.</p>
+            <div class="card-actions">
+              <button
+                class="btn btn-outline mt-5 font-bold border-bike-primary px-7 text-[#E76F51] hover:text-white hover:border-none hover:bg-bike-primary">Read
+                More</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- client section  -->
+    <section class="mb-36 max-w-[1170px] mx-auto">
+      <h1 class="text-4xl font-bold mb-16 text-center">Happy <span class="text-[#E76F51]">Clients says</span></h1>
+      <!-- card container  -->
+      <div
+        class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 place-items-center gap-10 md:gap-x-0 md:gap-y-4 lg:gap-3">
+        <!-- card1  -->
+        <div class="card bg-base-100 w-96 border border-[#DEDEDE] rounded-none max-w-[320px]">
+          <figure class="px-10 pt-10">
+            <img src="./images/user-1.png" alt="Shoes" class="h-[149px] w-[149px]" />
+          </figure>
+          <div class="card-body space-y-2 items-center text-center">
+            <p class="text-base text-[#6C6C6C]">Slate helps you see how <br>
+              many more days you need <br>
+              to work to reach your financial <br>
+              goal for the month and year.</p>
+            <div class="rating">
+              <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400" />
+              <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400" />
+              <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400" />
+              <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400" checked="checked" />
+              <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400" />
+            </div>
+            <small class="font-bold text-[#23A6F0] text-sm">Regina Miles</small>
+            <small class="font-bold text-[#252B42] text-sm">Banker</small>
+          </div>
+        </div>
+
+        <!-- card2  -->
+        <div class="card bg-base-100 w-96 border border-[#DEDEDE] rounded-none max-w-[320px]">
+          <figure class="px-10 pt-10">
+            <img src="./images/user-2.png" alt="Shoes" class="h-[149px] w-[149px]" />
+          </figure>
+          <div class="card-body space-y-2 items-center text-center">
+            <p class="text-base text-[#6C6C6C]">Slate helps you see how <br>
+              many more days you need <br>
+              to work to reach your financial <br>
+              goal for the month and year.</p>
+            <div class="rating">
+              <input type="radio" name="rating-2.2" class="mask mask-star-2 bg-orange-400" />
+              <input type="radio" name="rating-2.2" class="mask mask-star-2 bg-orange-400" />
+              <input type="radio" name="rating-2.2" class="mask mask-star-2 bg-orange-400" />
+              <input type="radio" name="rating-2.2" class="mask mask-star-2 bg-orange-400" checked="checked" />
+              <input type="radio" name="rating-2.2" class="mask mask-star-2 bg-orange-400" />
+            </div>
+            <small class="font-bold text-[#23A6F0] text-sm">Regina Miles</small>
+            <small class="font-bold text-[#252B42] text-sm">Banker</small>
+          </div>
+        </div>
+
+        <!-- card3  -->
+        <div class="card bg-base-100 w-96 border border-[#DEDEDE] rounded-none max-w-[320px]">
+          <figure class="px-10 pt-10">
+            <img src="./images/user-3.png" alt="Shoes" class="h-[149px] w-[149px]" />
+          </figure>
+          <div class="card-body space-y-2 items-center text-center">
+            <p class="text-base text-[#6C6C6C]">Slate helps you see how <br>
+              many more days you need <br>
+              to work to reach your financial <br>
+              goal for the month and year.</p>
+            <div class="rating">
+              <input type="radio" name="rating-2.3" class="mask mask-star-2 bg-orange-400" />
+              <input type="radio" name="rating-2.3" class="mask mask-star-2 bg-orange-400" />
+              <input type="radio" name="rating-2.3" class="mask mask-star-2 bg-orange-400" />
+              <input type="radio" name="rating-2.3" class="mask mask-star-2 bg-orange-400" checked="checked" />
+              <input type="radio" name="rating-2.3" class="mask mask-star-2 bg-orange-400" />
+            </div>
+            <small class="font-bold text-[#23A6F0] text-sm">Regina Miles</small>
+            <small class="font-bold text-[#252B42] text-sm">Banker</small>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+
+    <!-- Faq section  -->
+    <section class="mb-36 md:container mx-auto">
+      <div class="mb-16">
+        <h1 class="text-center text-2xl md:text-4xl font-bold text-gray-700 mb-5">Frequently Asked Any <span
+            class="text-[#E76F51]">Questions</span>
+        </h1>
+      </div>
+
+      <div class="font-inter">
+        <div class="hero ">
+          <div class="hero-content md:container mx-auto flex-col lg:flex-row-reverse gap-10">
+            <div class="space-y-3">
+              <div class="collapse collapse-arrow rounded-md p-7 border border-[#D5E5FB]">
+                <input type="radio" name="my-accordion-3" checked="checked" />
+                <div class="collapse-title text-xl font-extrabold">What are the most important things I should <br>
+                  know about riding a bike??</div>
+                <div class="collapse-content">
+                  <p class="text-xs md:text-sm text-gray-500">Safety First! Always obey the rules of the road. Obey all
+                    traffic <br> signals, signs, and laws. Get in the mindset of “driving” your <br> bike—not just
+                    “riding” your bike. This will help you be a more <br> focused and legally compliant bike rider. </p>
+                </div>
+              </div>
+              <div class="collapse collapse-arrow border border-[#D5E5FB] rounded-md p-7">
+                <input type="radio" name="my-accordion-3" />
+                <div class="collapse-title text-xl font-extrabold">How can I tell if my helmet is old and I need a <br>
+                  new one?</div>
+                <div class="collapse-content">
+                  <p class="text-xs md:text-sm text-gray-500 font-poppins">Safety First! Always obey the rules of the
+                    road. Obey all traffic <br> signals, signs, and laws. Get in the mindset of “driving” your <br>
+                    bike—not just “riding” your bike. This will help you be a more <br> focused and legally compliant
+                    bike rider.</p>
+                </div>
+              </div>
+              <div class="collapse collapse-arrow border border-[#D5E5FB] rounded-md p-7">
+                <input type="radio" name="my-accordion-3" />
+                <div class="collapse-title text-xl font-extrabold">My bike has been in storage is it safe to ride?</div>
+                <div class="collapse-content">
+                  <p class="text-xs md:text-sm text-gray-500 font-poppins">Safety First! Always obey the rules of the
+                    road. Obey all traffic <br> signals, signs, and laws. Get in the mindset of “driving” your <br>
+                    bike—not just “riding” your bike. This will help you be a more <br> focused and legally compliant
+                    bike rider.</p>
+                </div>
+              </div>
+              <div class="collapse collapse-arrow border border-[#D5E5FB] rounded-md p-7">
+                <input type="radio" name="my-accordion-3" />
+                <div class="collapse-title text-xl font-extrabold">What rules should I follow when riding my bike?</div>
+                <div class="collapse-content">
+                  <p class="text-xs md:text-sm text-gray-500 font-poppins">Safety First! Always obey the rules of the
+                    road. Obey all traffic <br> signals, signs, and laws. Get in the mindset of “driving” your <br>
+                    bike—not just “riding” your bike. This will help you be a more <br> focused and legally compliant
+                    bike rider.</p>
+                </div>
+              </div>
+
+            </div>
+            <img src="./images/faq.png" class="max-w-full" />
+
+          </div>
+        </div>
+      </div>
+
+    </section>
+  </main>
+
+  <!-- footer section  -->
+  <footer class=" bg-slate-950 flex items-center justify-center">
+
+    <div class="footer text-neutral-content md:gap-7 p-10 md:container mx-auto justify-between">
+      <!-- right side foot  -->
+      <div class="flex gap-2 flex-col">
+        <div class="flex gap-4 text-base">
+          <p>Download Now</p>
+          <p>License</p>
+        </div>
+        <div class="flex-col flex gap-4 md:flex-row mb-6 text-base">
+          <p>About</p>
+          <p>Features</p>
+          <p>Careers</p>
+          <p>Pricing</p>
+          <p>Help</p>
+          <p>Privacy Policy</p>
+        </div>
+        <div>
+          <p class="text-xs text-[#D9DBE1]">© 2020 bike. All rights reserved</p>
+        </div>
+      </div>
+      <!-- left side foot  -->
+      <div class="flex flex-col gap-4">
+        <h1 class="text-[#D9DBE1] text-xl font-medium">Get the App</h1>
+        <div class="flex flex-col gap-4">
+          <a>
+            <img src="./images/ios.png" alt="" class="w-2/3 cursor-pointer">
+          </a>
+          <a>
+            <img src="./images/android.png" alt="" class="w-2/3 cursor-pointer">
+          </a>
+        </div>
+      </div>
+    </div>
+
+  </footer>
+
+
+</body>
+
+</html>
